@@ -20,7 +20,7 @@
 ### 📦 config                (각종 설정 파일)  
 ┣ 📜 MariaDBConfig.java   (DB 설정)  
 ┣ 📜 WebConfig.java       (웹 설정)  
-┗ 📜 WssConfig.java       (웹소켓 설정)  
+┗ 📜 WebSocketConfig.java       (웹소켓 설정)  
 
 
 ### 📦 domain               (핵심 비즈니스 로직)  
